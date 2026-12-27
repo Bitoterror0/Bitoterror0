@@ -127,7 +127,7 @@ SQL Server, SQLTools, Power BI, WeKnow, Java, Python, Spring Boot, Windows Serve
 - **IBRASA, Ricoy e setor público — Jun/2017 — Jul/2018 · Ago/2018 — Mar/2019:** Jovem aprendiz na IBRASA e suporte de TI na Ricoy no período 2017–2018. Atividades de apoio em governança de TI no setor público em 2018–2019, conforme meu histórico.
 
 - **UNINOVE — Sistemas de Informação:** Bacharelado em andamento · previsão Nov/2027
-- **PUCPR — Desenvolvimento de Software:** Pós-graduação em andamento · previsão Jan/2027
+- **PUCPR — Análise e Desenvolvimento de Sistemas:** Tecnólogo em andamento · previsão Mar/2027
 - **Anhembi Morumbi — Segurança da Informação:** Tecnólogo concluído em 2023
 - **Curso online — CS50x:** Estudos sem certificado
 

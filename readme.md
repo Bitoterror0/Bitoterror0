@@ -65,7 +65,7 @@ Brasil · Inglês intermediário
 - **Exército Brasileiro:** atuação em análise de sistemas e suporte de TI, mar/2021–mar/2023.
 - **Segurança da Informação — Anhembi Morumbi:** tecnólogo concluído em 2023.
 - **Sistemas de Informação — UNINOVE:** bacharelado em andamento.
-- **Desenvolvimento de Software — PUCPR:** pós-graduação em andamento.
+- **Análise e Desenvolvimento de Sistemas — PUCPR:** tecnólogo em andamento.
 
 Experiência profissional e projetos de estudo têm contextos distintos. O código público não expõe sistemas internos ou dados de pacientes.
 
@@ -101,7 +101,7 @@ São propostas para explorar no futuro. [Conheça os nomes, objetivos e a ordem 
 
 Systems Analyst II based in Brazil, working with hospital applications, Oracle SQL/PLSQL, Soul MV and N2/N3 support. I investigate incidents, develop queries and reports, and support application continuity. I also develop back-end APIs with Node.js and Express as a freelancer.
 
-My background includes internal audit and IT support. I hold a degree in Information Security and am currently studying Information Systems and postgraduate Software Development. **English: intermediate.**
+My background includes internal audit and IT support. I hold a degree in Information Security and am currently studying Information Systems and Systems Analysis and Development. **English: intermediate.**
 
 [Download my résumé](docs/downloads/resume-international.pdf) · [Connect on LinkedIn](https://www.linkedin.com/in/victor-silva-lopes/)
 
