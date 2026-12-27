@@ -4,9 +4,9 @@
 
 **Analista de Sistemas II | Oracle SQL/PLSQL | Soul MV | Sustentação N2/N3 | Desenvolvimento**
 
-Investigo incidentes, apoio a continuidade de sistemas hospitalares e desenvolvo consultas, relatórios e rotinas em Oracle SQL/PLSQL. Também construo APIs com Node.js e Express em projetos freelance. Busco oportunidades em análise de sistemas, sustentação de aplicações e desenvolvimento, em saúde, bancos e empresas internacionais.
+Investigo incidentes, apoio a continuidade de sistemas hospitalares e desenvolvo consultas, relatórios e rotinas em Oracle SQL/PLSQL. Também construo APIs com Node.js e Express em projetos freelance.
 
-Remoto a partir do Brasil e híbrido conforme localização · CLT ou PJ · Inglês intermediário.
+Brasil · Inglês intermediário.
 
 [Conversar pelo LinkedIn](https://www.linkedin.com/in/victor-silva-lopes/) · [Portfólio interativo](https://bitoterror0.github.io/Bitoterror0/) · [Todos os repositórios](https://github.com/Bitoterror0?tab=repositories)
 

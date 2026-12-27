@@ -1,6 +1,6 @@
 Victor Silva Lopes
 
-Analista de Sistemas | Sustentação Hospitalar | Soul MV e Oracle SQL/PL/SQL
+Analista de Sistemas II | Sustentação Hospitalar | Soul MV, SQL Oracle, Python e BI
 
 LinkedIn: linkedin.com/in/victor-silva-lopes
 
@@ -8,11 +8,11 @@ GitHub: github.com/Bitoterror0 | Brasil
 
 Resumo profissional
 
-Analista de sistemas na Santa Casa de Misericórdia de Ribeirão Preto, com atuação em sustentação de aplicações hospitalares, Soul MV e suporte N2/N3. Desenvolvimento de consultas, relatórios e rotinas em Oracle SQL/PL/SQL para áreas assistenciais e administrativas. Experiência com parametrização de sistemas e infraestrutura em ambiente hospitalar de operação 24/7.
+Analista de sistemas na Santa Casa de Misericórdia de Ribeirão Preto, com atuação em sustentação N2/N3 do Soul MV, integrações, painéis de BI em Python e SQL Oracle e testes do ERP para a reforma tributária. Atendimento a áreas como Farmácia, Compras, Financeiro, Contabilidade e Enfermagem, em ambiente hospitalar de operação 24/7.
 
 Competências
 
-Soul MV; PEP Web; Report Web Designer; Controle de Salas; CAS/SSO; Oracle SQL/PL/SQL; suporte N2/N3; servidores, redes e backup.
+Soul MV; PEP Web; Report Web Designer; Controle de Salas; CAS/SSO; SQL; Oracle; PL/SQL; Python; BI; integrações; análise de causa raiz; suporte N2/N3; reforma tributária (IBS e CBS); LGPD; Active Directory; servidores, redes e backup.
 
 Experiência
 
@@ -20,11 +20,17 @@ Santa Casa de Misericórdia de Ribeirão Preto
 
 Ago/2025 - atual | Analista de Sistemas II desde Set/2026
 
-- Sustentação e parametrização de aplicações hospitalares Soul MV; atendimento N2/N3, investigação de incidentes e orientação aos usuários.
+- Sustentação N2/N3 e parametrização do ERP hospitalar Soul MV; investigação de incidentes com SQL, logs e análise de causa raiz; orientação aos usuários.
 
-- Desenvolvimento de consultas SQL, relatórios e rotinas em Oracle PL/SQL para áreas assistenciais e administrativas.
+- Painéis de BI em Python e SQL Oracle para centro cirúrgico, leitos, farmácia, estoque e compras. Consultas e relatórios em Oracle SQL e trabalho com PL/SQL.
 
-- Atuação com PEP Web, Report Web Designer, Controle de Salas e CAS/SSO, além de manutenção de servidores, rede e backups.
+- Recuperação de integração com laboratório, com identificação de falha de certificado SSL, e criação de monitor automático de serviços.
+
+- Participação nos testes do ERP para a reforma tributária (IBS e CBS) em ambiente de simulação: compras, notas, estoque, contas a pagar e contabilidade.
+
+- Atuação com PEP Web, Report Web Designer, Controle de Salas e CAS/SSO; apoio a servidores, redes e backups; documentação técnica.
+
+- Participação em levantamento de infraestrutura com Active Directory e VMware vCenter; procedimentos com referência em CIS Controls, NIST CSF e LGPD.
 
 Freelance | Desenvolvedor Back-end
 
@@ -52,6 +58,6 @@ UNINOVE - Bacharelado em Sistemas de Informação | Em andamento; previsão: Nov
 
 Universidade Anhembi Morumbi - Tecnólogo em Segurança da Informação | Concluído em 2023.
 
-Idioma e disponibilidade
+Idioma
 
-Inglês intermediário. Disponível para remoto a partir do Brasil e híbrido conforme localização; CLT ou PJ.
+Inglês intermediário.

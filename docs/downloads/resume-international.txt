@@ -1,6 +1,6 @@
 Victor Silva Lopes
 
-Systems Analyst | Application Support | Oracle SQL/PLSQL
+Systems Analyst II | Oracle SQL, Python & BI | L2/L3 Support for Critical Systems & ERP
 
 LinkedIn: linkedin.com/in/victor-silva-lopes
 
@@ -8,11 +8,11 @@ GitHub: github.com/Bitoterror0 | Brasil
 
 Professional summary
 
-Systems analyst with experience supporting hospital applications, handling L2/L3 support requests, and developing Oracle SQL/PLSQL queries and routines. Work includes incident investigation, system configuration, and support for clinical and administrative teams. Additional experience in IT support, internal audit, and freelance back-end development. Interested in systems analysis and application support roles.
+Systems analyst supporting a hospital ERP, with experience in L2/L3 application support, Oracle SQL, BI dashboards in Python, integrations and ERP testing. Work includes incident investigation, system configuration, and support for clinical, administrative and finance teams. Degree in Information Security, with additional experience in internal audit, IT support and freelance back-end development.
 
 Core skills
 
-Oracle SQL/PLSQL; L2/L3 application support; incident investigation; reporting; Soul MV; servers, networks and backups; Node.js and Express.
+SQL; Oracle; PL/SQL; Python; BI; L2/L3 application support; root cause analysis; ERP; integrations; Soul MV; information security; internal audit; PowerShell; Active Directory; servers, networks and backups; Node.js and Express.
 
 Experience
 
@@ -20,11 +20,17 @@ Santa Casa de Misericórdia de Ribeirão Preto
 
 Aug 2025 - present | Systems Analyst II since Sep 2026
 
-- Support and configure Soul MV hospital applications; handle L2/L3 requests, investigate incidents, and guide users.
+- Provide L2/L3 support and configuration for the Soul MV hospital ERP; investigate incidents using SQL, logs and root cause analysis; guide users.
 
-- Develop SQL queries, reports, and Oracle PL/SQL routines for clinical and administrative teams.
+- Build BI dashboards with Python and Oracle SQL for surgery, beds, pharmacy, inventory and purchasing. Create queries and reports in Oracle SQL and work with PL/SQL.
 
-- Work with PEP Web, Report Web Designer, Controle de Salas, and CAS/SSO; perform server, network, and backup maintenance.
+- Took part in the recovery of a laboratory integration, identifying an SSL certificate failure, and built an automatic service monitor.
+
+- Take part in ERP testing for Brazil's tax reform (IBS and CBS) in a simulation environment: purchasing, invoices, inventory, accounts payable and accounting.
+
+- Work with PEP Web, Report Web Designer, Controle de Salas and CAS/SSO; support servers, networks and backups; write technical documentation.
+
+- Contributed to an infrastructure survey using Active Directory and VMware vCenter; wrote procedures based on CIS Controls, NIST CSF and Brazil's data protection law (LGPD).
 
 Freelance | Back-end Developer
 
@@ -62,6 +68,6 @@ Universidade Anhembi Morumbi - Brazilian undergraduate technology degree (Tecnó
 
 CS50x - Online course studies; no certificate.
 
-Languages and work preferences
+Languages
 
-Intermediate English. Open to remote work from Brazil and hybrid roles depending on location; employment or contractor arrangements.
+Intermediate English.

@@ -1,6 +1,6 @@
 Victor Silva Lopes
 
-Analista de Sistemas II | Oracle SQL/PLSQL | Sustentação N2/N3
+Analista de Sistemas II | SQL Oracle, Python e BI | Sustentação N2/N3 de Sistemas Críticos e ERP
 
 LinkedIn: linkedin.com/in/victor-silva-lopes
 
@@ -8,11 +8,11 @@ GitHub: github.com/Bitoterror0 | Brasil
 
 Resumo profissional
 
-Analista de sistemas em ambiente hospitalar, com atuação em Soul MV, sustentação N2/N3 e desenvolvimento de consultas, relatórios e rotinas em Oracle SQL/PLSQL. Experiência com servidores, redes e backups, além de auditoria interna e suporte de TI. Desde 2021, desenvolvo APIs como freelancer com Node.js e Express, integradas a MongoDB e MySQL. Busco oportunidades em análise e sustentação de aplicações e desenvolvimento, em saúde, bancos e empresas internacionais.
+Analista de sistemas em ambiente hospitalar, com atuação em sustentação N2/N3 do ERP Soul MV, painéis de BI em Python e SQL Oracle, integrações e testes para a reforma tributária. Experiência com servidores, redes e backups, além de auditoria interna e suporte de TI. Tecnólogo em Segurança da Informação. Desde 2021, desenvolvo APIs como freelancer com Node.js e Express, integradas a MongoDB e MySQL.
 
 Competências
 
-Oracle SQL/PLSQL; Soul MV; PEP Web; Report Web Designer; Controle de Salas; CAS/SSO; suporte N2/N3; incidentes; Node.js; Express; MongoDB; MySQL; redes, servidores e backup.
+SQL; Oracle; PL/SQL; Python; BI; Soul MV; ERP; PEP Web; Report Web Designer; Controle de Salas; CAS/SSO; suporte N2/N3; análise de causa raiz; integrações; PowerShell; Active Directory; VMware vCenter; LGPD; Node.js; Express; MongoDB; MySQL; redes, servidores e backup.
 
 Experiência
 
@@ -20,11 +20,17 @@ Santa Casa de Misericórdia de Ribeirão Preto
 
 Ago/2025 - atual | Analista de Sistemas II desde Set/2026
 
-- Sustentação e parametrização de aplicações hospitalares Soul MV; atendimento N2/N3, investigação de incidentes e orientação aos usuários.
+- Sustentação N2/N3 e parametrização do ERP hospitalar Soul MV; investigação de incidentes com SQL, logs e análise de causa raiz; orientação aos usuários.
 
-- Desenvolvimento de consultas SQL, relatórios e rotinas em Oracle PL/SQL para áreas assistenciais e administrativas.
+- Painéis de BI em Python e SQL Oracle para centro cirúrgico, leitos, farmácia, estoque e compras. Consultas e relatórios em Oracle SQL e trabalho com PL/SQL.
 
-- Atuação com PEP Web, Report Web Designer, Controle de Salas e CAS/SSO, além de manutenção de servidores, rede e backups.
+- Recuperação de integração com laboratório, com identificação de falha de certificado SSL, e criação de monitor automático de serviços.
+
+- Participação nos testes do ERP para a reforma tributária (IBS e CBS) em ambiente de simulação: compras, notas, estoque, contas a pagar e contabilidade.
+
+- Atuação com PEP Web, Report Web Designer, Controle de Salas e CAS/SSO; apoio a servidores, redes e backups; documentação técnica.
+
+- Participação em levantamento de infraestrutura com Active Directory e VMware vCenter; procedimentos com referência em CIS Controls, NIST CSF e LGPD.
 
 Freelance | Desenvolvedor Back-end
 
@@ -48,7 +54,7 @@ Experiências anteriores
 
 2017 - 2019
 
-- Atividades de apoio em governança de TI no setor público (Ago/2018 - Mar/2019). Jovem aprendiz na IBRASA e suporte de TI na Ricoy (Jun/2017 - Jul/2018), conforme histórico profissional.
+- Atividades de apoio em governança de TI no setor público (Ago/2018 - Mar/2019). Jovem aprendiz na IBRASA e suporte de TI na Ricoy (Jun/2017 - Jul/2018).
 
 Projetos selecionados
 
@@ -68,6 +74,6 @@ Universidade Anhembi Morumbi - Tecnólogo em Segurança da Informação | Conclu
 
 CS50x - Estudos pelo curso online; sem certificado.
 
-Idioma e disponibilidade
+Idioma
 
-Inglês intermediário. Disponível para remoto a partir do Brasil e híbrido conforme localização; CLT ou PJ.
+Inglês intermediário.

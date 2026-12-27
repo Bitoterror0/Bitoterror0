@@ -19,7 +19,7 @@ Conecto a operação hospitalar ao desenvolvimento de soluções: investigo inci
 
 [Projetos](#projetos-selecionados) · [Experiência](#experiência-e-foco) · [Currículo PT](docs/downloads/curriculo-victor.pdf) · [English résumé](docs/downloads/resume-international.pdf) · [LinkedIn](https://www.linkedin.com/in/victor-silva-lopes/)
 
-Brasil · Remoto e híbrido conforme localização · CLT ou PJ · Inglês intermediário
+Brasil · Inglês intermediário
 
 ---
 
@@ -86,7 +86,7 @@ Experiência profissional e projetos de estudo têm contextos distintos. O códi
 
 </details>
 
-Para oportunidades em análise de sistemas, sustentação de aplicações e desenvolvimento: **[vamos conversar no LinkedIn](https://www.linkedin.com/in/victor-silva-lopes/)**.
+Para trocar ideias sobre análise de sistemas, sustentação de aplicações e desenvolvimento: **[vamos conversar no LinkedIn](https://www.linkedin.com/in/victor-silva-lopes/)**.
 
 **Prefere uma experiência interativa?** [Entre no BIT//VERSE →](https://bitoterror0.github.io/Bitoterror0/) — portfólio com trajetória, projetos e currículo.
 
@@ -97,13 +97,12 @@ Para oportunidades em análise de sistemas, sustentação de aplicações e dese
 São propostas para explorar no futuro. [Conheça os nomes, objetivos e a ordem sugerida →](docs/ideias-projetos.md)
 
 <details>
-<summary><strong>English / International opportunities</strong></summary>
+<summary><strong>English</strong></summary>
 
 Systems Analyst II based in Brazil, working with hospital applications, Oracle SQL/PLSQL, Soul MV and N2/N3 support. I investigate incidents, develop queries and reports, and support application continuity. I also develop back-end APIs with Node.js and Express as a freelancer.
 
 My background includes internal audit and IT support. I hold a degree in Information Security and am currently studying Information Systems and postgraduate Software Development. **English: intermediate.**
 
-Open to systems analysis, application support and development opportunities.  
 [Download my résumé](docs/downloads/resume-international.pdf) · [Connect on LinkedIn](https://www.linkedin.com/in/victor-silva-lopes/)
 
 </details>
